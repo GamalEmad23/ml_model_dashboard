@@ -1,0 +1,501 @@
+age,salary,years_experience,education,department,hours_per_week,performance_score,num_projects,left_company
+58,47350,5,Master,Sales,50,3.4,14,Stayed
+48,113008,17,Bachelor,Sales,37,1.4,12,Left
+34,114297,23,Bachelor,Sales,35,1.6,12,Left
+62,45351,9,Master,Engineering,37,1.4,2,Left
+27,108668,4,Master,HR,47,3.3,3,Stayed
+40,35305,22,PhD,HR,32,4.5,3,Left
+58,95353,9,Bachelor,Finance,51,2.7,12,Stayed
+38,96797,11,Bachelor,Finance,41,1.6,12,Left
+42,85953,1,High School,Finance,58,3.2,9,Stayed
+30,77458,12,PhD,Sales,55,4.2,7,Stayed
+30,40358,7,High School,HR,32,4.0,8,Left
+43,23267,1,Bachelor,Sales,51,4.5,11,Left
+55,102745,19,PhD,Engineering,35,2.1,10,Left
+59,109588,0,Master,Finance,31,1.8,11,Left
+43,58513,4,PhD,Sales,52,4.5,9,Left
+22,46092,8,Master,Sales,41,3.6,6,Left
+41,31338,16,Master,Engineering,31,2.2,4,Left
+21,20412,8,PhD,Marketing,35,4.0,12,Left
+43,27543,10,Master,HR,46,4.3,1,Left
+63,53496,14,High School,Marketing,32,3.5,8,Stayed
+49,80692,23,Bachelor,Finance,31,3.8,7,Stayed
+57,109084,5,Master,Sales,52,2.5,2,Stayed
+21,112920,22,High School,Engineering,59,3.2,8,Stayed
+40,64425,2,Master,Engineering,49,3.1,12,Stayed
+52,58756,29,Bachelor,HR,37,4.4,5,Stayed
+31,38888,16,High School,Marketing,51,4.4,7,Left
+41,55735,4,Bachelor,HR,41,4.3,4,Stayed
+63,67295,29,Bachelor,Sales,55,1.0,5,Left
+44,103042,27,High School,HR,33,4.0,8,Stayed
+46,105999,11,High School,Engineering,34,4.0,1,Stayed
+61,37955,17,High School,Engineering,42,3.7,1,Left
+47,57841,13,PhD,Finance,58,4.0,4,Left
+35,90640,20,High School,Finance,44,4.4,3,Stayed
+34,85510,23,High School,Sales,54,2.9,13,Stayed
+63,54911,10,High School,Marketing,52,3.0,10,Left
+22,79031,8,High School,HR,45,1.5,12,Left
+56,108726,1,Master,Sales,39,2.5,2,Stayed
+26,27357,11,PhD,Finance,59,3.6,12,Left
+40,52479,2,Bachelor,HR,59,4.1,3,Left
+28,81476,2,High School,Finance,54,1.9,11,Left
+58,64811,0,Master,HR,52,1.6,11,Left
+37,56208,7,Master,Marketing,45,3.7,14,Stayed
+23,40150,21,Master,Sales,41,1.0,11,Left
+44,91180,27,Bachelor,HR,46,1.7,1,Left
+33,63286,28,High School,Engineering,45,1.1,1,Left
+28,88450,7,PhD,Engineering,41,1.7,6,Left
+45,41352,10,PhD,HR,37,1.7,5,Left
+21,75069,8,Master,HR,49,2.6,8,Stayed
+39,34397,4,Bachelor,HR,32,2.6,2,Stayed
+47,61555,13,Bachelor,Engineering,45,4.5,4,Stayed
+26,66959,27,Bachelor,Engineering,59,3.0,8,Stayed
+63,20728,29,PhD,HR,42,3.9,12,Left
+27,70517,2,Master,Finance,52,1.4,6,Left
+54,86234,20,High School,Finance,57,1.9,1,Left
+33,59954,4,PhD,Marketing,48,3.8,4,Stayed
+36,67280,4,Master,Sales,37,1.2,1,Left
+55,99459,18,Master,Finance,51,2.9,13,Stayed
+59,36779,26,High School,Engineering,34,3.4,2,Left
+23,83932,13,High School,Finance,49,3.4,5,Stayed
+21,92936,25,High School,Marketing,37,1.1,14,Left
+25,44466,29,Bachelor,Marketing,53,2.3,8,Left
+61,56939,3,High School,Sales,41,3.5,8,Stayed
+23,89896,24,Master,Finance,30,1.6,11,Left
+48,55270,12,High School,Engineering,54,3.8,3,Left
+37,79163,9,Master,Engineering,59,4.0,11,Stayed
+45,102637,24,PhD,HR,50,4.9,13,Stayed
+63,71934,17,Bachelor,Engineering,49,1.8,4,Left
+53,84895,7,PhD,Sales,35,4.3,10,Stayed
+29,52307,7,PhD,Sales,51,3.1,11,Left
+55,74098,6,Master,Engineering,47,2.5,14,Stayed
+33,80921,7,PhD,Engineering,37,1.5,6,Left
+50,25486,13,Master,HR,36,3.9,11,Left
+34,28335,18,High School,Engineering,30,1.9,11,Left
+27,106900,28,High School,HR,50,2.5,10,Stayed
+33,109112,5,Master,HR,45,1.3,3,Left
+42,117203,0,High School,Engineering,41,4.2,2,Stayed
+59,31130,22,Bachelor,Marketing,35,4.1,6,Left
+40,107508,14,PhD,Marketing,49,3.9,11,Stayed
+35,80566,0,Bachelor,HR,31,2.2,13,Left
+64,86703,24,PhD,Engineering,58,1.7,5,Left
+37,47192,16,High School,Marketing,43,3.6,14,Left
+43,21062,0,Bachelor,Engineering,33,3.0,10,Stayed
+45,104076,14,High School,Engineering,30,1.7,5,Left
+44,109780,22,PhD,Engineering,52,3.7,10,Stayed
+64,41545,1,Master,Finance,47,5.0,13,Stayed
+60,41689,13,Master,Engineering,42,4.0,5,Left
+48,31174,20,Bachelor,Finance,31,4.0,10,Left
+34,108461,7,High School,HR,38,4.8,12,Stayed
+64,29348,7,High School,Marketing,50,1.8,5,Left
+20,43714,18,Bachelor,Marketing,31,3.3,3,Left
+44,58102,6,Master,Marketing,56,4.9,7,Left
+26,94460,18,PhD,Marketing,54,1.7,6,Left
+28,109930,5,Bachelor,Marketing,38,3.8,4,Stayed
+43,26801,5,PhD,Marketing,30,3.3,2,Stayed
+20,92267,2,Master,Marketing,40,3.3,12,Stayed
+63,68136,6,High School,HR,32,3.8,9,Stayed
+27,43625,18,Master,Engineering,49,4.7,1,Left
+43,102873,7,Bachelor,Sales,59,4.1,13,Stayed
+30,92592,9,High School,Finance,52,1.2,13,Left
+36,97052,19,Bachelor,Sales,55,4.4,11,Stayed
+27,64261,14,Bachelor,Sales,33,1.9,14,Left
+54,21542,14,Master,Engineering,47,2.5,4,Left
+54,41677,28,Bachelor,Engineering,52,2.8,1,Left
+52,66732,0,Master,Engineering,35,2.9,13,Stayed
+24,70343,19,High School,Marketing,32,2.7,6,Stayed
+61,59081,29,Master,HR,51,4.7,4,Left
+58,82856,6,High School,Marketing,40,3.8,5,Stayed
+60,113105,26,Master,HR,44,3.5,5,Stayed
+47,108858,3,PhD,HR,51,1.2,9,Left
+26,39065,28,PhD,Sales,57,4.6,1,Left
+28,103460,5,Bachelor,Sales,34,4.6,13,Stayed
+27,108092,24,Master,HR,49,4.1,2,Stayed
+31,74693,0,Master,HR,39,1.0,13,Left
+53,46962,28,High School,Marketing,41,1.2,6,Left
+52,48295,4,Bachelor,Marketing,44,1.9,5,Left
+42,33807,26,Master,Sales,46,1.5,11,Left
+43,62348,22,Bachelor,Engineering,39,2.6,7,Stayed
+56,46432,0,PhD,HR,35,4.7,3,Stayed
+54,103285,29,Master,Marketing,47,2.9,3,Stayed
+63,111792,3,Master,Sales,42,1.1,10,Left
+59,77854,21,Bachelor,Marketing,32,2.1,2,Left
+41,60262,1,Master,HR,59,1.2,13,Left
+46,57080,9,Bachelor,HR,53,1.1,3,Left
+54,21324,4,Master,Finance,39,2.1,10,Left
+20,111267,26,High School,Engineering,59,2.1,1,Left
+54,55909,9,Bachelor,Finance,43,4.1,5,Stayed
+56,109339,0,Master,Sales,35,4.9,14,Stayed
+33,39870,21,PhD,Marketing,32,2.5,12,Left
+22,54578,5,Master,Sales,45,2.7,5,Stayed
+20,92124,12,PhD,HR,36,4.4,12,Stayed
+24,46790,14,PhD,Finance,49,2.1,11,Left
+45,45289,3,High School,Finance,43,1.6,7,Left
+33,75129,12,Bachelor,Finance,38,4.4,4,Stayed
+58,113714,23,Master,Sales,44,1.2,3,Left
+46,114246,19,High School,HR,50,3.5,1,Stayed
+28,35485,23,Master,Marketing,32,3.2,12,Left
+34,64482,14,PhD,Marketing,31,2.4,8,Left
+34,106188,28,Bachelor,Sales,56,2.3,13,Left
+45,24748,7,Master,Finance,31,4.1,3,Left
+61,106769,4,Master,Engineering,32,1.3,13,Left
+32,29435,28,PhD,Sales,47,1.9,2,Left
+51,23709,14,Master,Sales,43,3.9,11,Left
+58,50355,3,Master,HR,49,3.2,4,Stayed
+51,75771,11,PhD,Marketing,47,1.5,3,Left
+23,77799,12,High School,Sales,39,4.5,13,Stayed
+49,33116,1,PhD,Sales,54,2.6,1,Left
+56,45470,26,High School,Finance,31,4.3,3,Left
+42,62344,18,Bachelor,Finance,54,4.2,12,Stayed
+58,62918,18,High School,Engineering,58,3.5,2,Stayed
+64,72224,3,High School,HR,51,3.0,8,Stayed
+34,59298,3,Bachelor,Engineering,30,4.9,6,Stayed
+62,100219,25,High School,Finance,33,1.6,9,Left
+48,81629,10,PhD,Marketing,43,3.9,8,Stayed
+55,86040,26,High School,Finance,30,1.8,10,Left
+32,119518,4,Bachelor,HR,43,2.4,3,Left
+51,119835,19,PhD,Finance,45,2.2,5,Left
+26,48016,10,Bachelor,HR,51,4.8,7,Left
+41,43960,29,Bachelor,HR,43,4.9,5,Left
+47,53591,9,Master,HR,58,1.7,8,Left
+21,102848,7,Master,HR,49,1.1,12,Left
+61,87641,5,Bachelor,HR,32,3.9,5,Stayed
+64,56395,5,Bachelor,Marketing,32,2.7,1,Stayed
+25,42700,7,Bachelor,Engineering,38,1.4,5,Left
+47,54620,22,Master,Sales,35,3.7,4,Stayed
+47,40559,14,Master,Engineering,54,3.2,6,Left
+63,113045,25,High School,HR,42,4.9,3,Stayed
+63,113396,13,High School,Marketing,50,1.9,11,Left
+39,81642,10,Bachelor,Finance,31,2.6,5,Stayed
+49,96539,11,PhD,Marketing,37,3.2,2,Stayed
+30,41732,25,PhD,HR,50,4.2,11,Left
+47,111362,12,Master,Marketing,31,3.2,6,Stayed
+44,50354,7,Master,Marketing,33,3.5,13,Stayed
+58,33843,29,Master,HR,54,1.9,12,Left
+52,91726,17,Bachelor,Marketing,44,4.4,6,Stayed
+20,37640,24,PhD,Sales,33,2.7,5,Left
+46,72528,0,High School,Sales,42,1.6,6,Left
+32,58413,14,Bachelor,Marketing,57,3.7,11,Left
+60,72638,7,High School,Finance,41,1.9,7,Left
+22,72736,27,High School,HR,57,1.4,12,Left
+58,88866,10,Bachelor,Sales,42,4.4,5,Stayed
+25,39087,11,High School,Finance,43,2.8,1,Left
+27,61430,11,PhD,Marketing,49,4.0,8,Stayed
+46,44504,3,High School,Finance,47,2.2,4,Left
+28,27114,15,PhD,Engineering,58,4.1,9,Left
+56,98859,3,PhD,Sales,57,1.4,14,Left
+52,119657,4,PhD,Marketing,35,2.4,10,Left
+61,30975,23,Master,HR,58,4.9,12,Left
+63,31023,4,High School,Marketing,40,4.2,6,Stayed
+43,41447,7,Bachelor,HR,59,3.0,1,Left
+34,110469,9,Bachelor,Marketing,31,2.4,3,Left
+51,43959,16,High School,Finance,57,4.5,3,Left
+51,86203,27,Master,Finance,52,3.2,10,Stayed
+43,49703,25,Master,Finance,48,4.0,12,Left
+60,29337,8,PhD,Engineering,48,4.0,12,Left
+31,66427,21,High School,HR,34,1.1,4,Left
+58,81529,18,High School,Finance,48,1.5,6,Left
+21,104665,28,Bachelor,Engineering,31,3.6,7,Stayed
+22,51921,13,High School,HR,39,1.6,10,Left
+56,53307,7,Master,Marketing,54,2.0,4,Left
+36,47355,8,High School,Engineering,31,4.8,6,Left
+21,24835,21,Bachelor,Sales,59,3.2,11,Left
+21,40159,10,PhD,Engineering,40,4.0,1,Left
+47,67605,22,Bachelor,Engineering,47,3.2,14,Stayed
+42,58088,0,Bachelor,HR,58,3.2,8,Left
+56,98752,13,PhD,Marketing,53,1.4,7,Left
+51,75284,4,Bachelor,Sales,44,2.4,11,Left
+52,77043,20,Bachelor,Finance,38,2.1,11,Left
+20,55547,25,High School,Finance,52,2.6,9,Left
+38,117007,13,High School,Engineering,48,4.2,3,Stayed
+21,102844,3,PhD,HR,38,2.5,2,Stayed
+63,47532,21,High School,HR,32,2.8,1,Left
+45,54349,22,High School,Finance,50,2.6,3,Stayed
+51,65445,24,Bachelor,Sales,38,1.4,5,Left
+25,25713,0,Master,Marketing,57,2.8,14,Left
+51,76178,21,High School,Sales,59,1.8,11,Left
+23,69407,22,Master,Marketing,43,1.7,2,Left
+30,90340,18,High School,Finance,48,1.4,12,Left
+36,70990,7,High School,Marketing,36,2.4,3,Left
+57,95672,14,PhD,HR,45,4.0,4,Stayed
+43,85545,20,PhD,Engineering,45,2.1,7,Left
+24,104791,14,PhD,Engineering,57,2.2,13,Left
+53,78141,8,Master,Finance,30,3.6,3,Stayed
+25,43793,20,Bachelor,HR,33,1.8,9,Left
+41,76570,8,High School,Sales,33,4.6,8,Stayed
+30,115084,9,High School,HR,36,3.1,4,Stayed
+35,57892,19,High School,Engineering,37,2.8,13,Stayed
+52,21015,24,Master,Engineering,46,3.2,1,Left
+28,81813,20,PhD,HR,34,1.7,1,Left
+25,47712,25,Bachelor,HR,36,3.5,1,Left
+35,28415,8,Master,Engineering,57,2.5,1,Left
+48,82292,2,PhD,Sales,49,4.6,8,Stayed
+22,43833,19,Master,Finance,58,1.7,3,Left
+39,24158,24,Bachelor,Finance,49,3.0,6,Left
+55,82680,25,PhD,HR,33,3.4,3,Stayed
+38,40309,10,Master,Finance,57,1.1,11,Left
+45,26970,5,Bachelor,Engineering,35,2.5,5,Stayed
+22,92474,1,High School,Engineering,36,3.9,13,Stayed
+38,106704,6,Bachelor,HR,47,4.3,14,Stayed
+39,66540,17,High School,HR,34,2.3,13,Left
+51,40384,26,Master,HR,49,4.2,7,Left
+26,38017,1,PhD,Sales,59,4.9,2,Left
+60,95880,26,PhD,Finance,58,4.4,6,Stayed
+52,28702,16,Master,HR,32,1.5,13,Left
+59,20384,10,PhD,Marketing,36,4.0,6,Left
+58,20404,26,PhD,Marketing,56,2.3,11,Left
+37,60943,11,High School,Engineering,57,5.0,3,Stayed
+59,67926,26,Master,Finance,51,2.9,6,Stayed
+20,49189,18,Bachelor,HR,43,1.5,10,Left
+30,32763,21,High School,Marketing,36,3.9,10,Left
+47,38384,23,Master,Finance,34,2.3,14,Left
+44,80100,24,High School,Engineering,58,5.0,5,Stayed
+42,118142,6,Bachelor,Sales,51,4.9,12,Stayed
+50,29860,19,Bachelor,Finance,34,3.6,2,Left
+49,100642,5,Master,Finance,59,1.5,9,Left
+61,70612,20,Bachelor,Sales,52,3.7,8,Stayed
+54,43574,23,High School,Finance,31,1.4,3,Left
+26,43524,0,Bachelor,Engineering,59,1.1,8,Left
+35,89172,16,High School,Engineering,56,4.3,14,Stayed
+45,30916,28,High School,Sales,50,1.8,9,Left
+21,24809,10,Bachelor,HR,51,2.5,14,Left
+20,52201,21,Master,Marketing,35,4.9,3,Stayed
+31,73330,25,PhD,HR,44,2.3,3,Left
+24,33456,27,Bachelor,Finance,50,2.2,2,Left
+56,76397,17,High School,Marketing,39,4.7,8,Stayed
+51,58765,20,High School,Sales,52,1.4,10,Left
+28,54816,16,Bachelor,Sales,55,4.0,1,Left
+60,65106,6,Master,Marketing,53,5.0,8,Stayed
+54,73932,16,Master,Engineering,36,4.6,7,Stayed
+38,37100,19,High School,Marketing,34,3.6,14,Left
+35,77091,8,High School,Finance,30,2.3,7,Left
+22,41949,16,Master,Engineering,42,2.0,3,Left
+39,90080,19,PhD,Sales,50,4.3,1,Stayed
+43,57744,21,Bachelor,Marketing,55,4.5,4,Left
+52,65543,21,High School,HR,47,3.1,9,Stayed
+43,112193,27,High School,HR,42,2.0,5,Left
+30,56187,28,Master,Finance,50,1.5,1,Left
+27,27239,7,Bachelor,HR,50,1.3,5,Left
+55,34489,16,Master,Marketing,47,3.9,13,Left
+57,78017,6,Bachelor,Marketing,34,2.7,8,Stayed
+59,81877,0,Bachelor,HR,42,4.6,8,Stayed
+39,63125,12,Bachelor,Marketing,33,4.0,5,Stayed
+54,69922,29,High School,Finance,46,1.8,12,Left
+44,114074,22,PhD,Engineering,32,3.5,9,Stayed
+54,52049,18,Master,Finance,46,2.7,1,Stayed
+44,57131,26,PhD,Finance,57,3.3,4,Left
+48,62944,23,Master,Marketing,40,4.0,3,Stayed
+37,93963,18,Bachelor,Engineering,50,4.2,2,Stayed
+37,44285,29,High School,Marketing,49,4.4,8,Left
+21,57626,29,PhD,Sales,52,2.0,7,Left
+54,62808,28,High School,Marketing,50,1.1,9,Left
+35,108464,16,Master,Marketing,55,4.0,2,Stayed
+60,73871,12,High School,Marketing,59,1.4,14,Left
+55,39198,28,High School,Engineering,33,2.3,14,Left
+52,39758,29,PhD,Marketing,31,1.0,4,Left
+23,35254,15,Bachelor,Engineering,49,3.7,14,Left
+52,64238,7,High School,HR,45,1.7,6,Left
+33,21252,18,Bachelor,Sales,57,3.6,11,Left
+40,59764,17,Master,Engineering,47,5.0,3,Stayed
+39,97709,0,High School,HR,37,1.3,8,Left
+27,57441,13,PhD,Engineering,32,1.3,3,Left
+26,112234,18,Master,Engineering,38,2.4,14,Left
+22,73682,14,Master,Sales,58,4.5,12,Stayed
+36,79494,17,PhD,Finance,49,1.9,13,Left
+52,101317,1,High School,Finance,58,2.4,13,Left
+31,85215,21,High School,Engineering,35,1.3,2,Left
+41,98587,27,Master,Marketing,39,4.1,13,Stayed
+41,26949,16,High School,HR,50,2.6,13,Left
+49,75393,17,Bachelor,Marketing,39,4.0,3,Stayed
+57,93553,29,PhD,Marketing,42,4.6,11,Stayed
+57,26941,5,Bachelor,Engineering,46,1.9,6,Left
+64,45934,18,High School,Engineering,38,4.2,2,Left
+27,43386,3,Master,Engineering,46,1.2,8,Left
+46,81886,0,PhD,Engineering,53,4.6,1,Stayed
+46,95745,7,High School,Finance,38,3.6,7,Stayed
+53,103251,28,High School,Engineering,38,4.5,2,Stayed
+40,114456,22,Master,Finance,30,1.0,10,Left
+49,73413,6,Master,Finance,31,1.7,12,Left
+52,76800,2,Bachelor,Engineering,57,2.6,6,Stayed
+47,117239,9,PhD,Sales,45,2.5,12,Stayed
+52,62318,9,PhD,HR,58,1.9,2,Left
+24,90173,18,Master,Marketing,30,2.5,2,Stayed
+38,90390,13,Bachelor,Finance,39,1.5,10,Left
+23,72329,1,PhD,HR,47,2.7,13,Stayed
+54,63088,27,Master,Sales,55,4.2,8,Stayed
+36,59811,0,High School,Marketing,57,2.9,12,Left
+63,75479,22,PhD,Marketing,37,1.1,2,Left
+47,105392,22,Bachelor,Finance,50,2.7,7,Stayed
+49,107369,27,Bachelor,Engineering,57,1.1,3,Left
+48,39963,17,Bachelor,Sales,40,4.9,8,Left
+25,75123,6,High School,Finance,52,1.5,7,Left
+54,112705,28,PhD,Sales,31,3.8,14,Stayed
+60,93477,7,PhD,Engineering,37,4.9,8,Stayed
+56,34388,0,High School,Engineering,56,4.3,14,Left
+43,25569,24,PhD,Finance,51,3.8,7,Left
+48,89836,22,High School,Engineering,37,4.4,11,Stayed
+50,56586,2,High School,HR,46,4.9,6,Stayed
+54,32015,23,High School,Marketing,44,3.5,13,Left
+52,65002,22,Bachelor,Finance,46,3.2,7,Stayed
+40,26254,26,PhD,Sales,57,3.5,5,Left
+51,37144,28,High School,HR,52,3.1,7,Left
+42,44214,7,PhD,Finance,53,3.5,1,Left
+52,100719,21,Bachelor,Engineering,42,2.8,1,Stayed
+22,91774,24,High School,Engineering,48,1.9,9,Left
+37,26090,14,Master,Engineering,34,1.5,14,Left
+44,31637,4,Bachelor,Engineering,41,1.3,5,Left
+61,42415,2,Master,Sales,30,2.1,13,Left
+50,44071,18,PhD,HR,52,1.2,5,Left
+22,78243,0,PhD,Marketing,34,3.3,3,Stayed
+59,61240,27,Bachelor,Sales,37,2.1,5,Left
+43,103807,14,PhD,Sales,42,4.3,3,Stayed
+51,53434,7,Master,Marketing,37,1.3,9,Left
+41,89724,1,High School,Marketing,54,1.9,9,Left
+42,95697,2,High School,Engineering,52,3.9,6,Stayed
+21,48732,23,High School,Sales,40,3.4,1,Left
+46,31314,13,Bachelor,Finance,30,1.3,7,Left
+61,43954,23,PhD,Marketing,42,4.5,7,Left
+21,77108,13,Master,Marketing,48,4.5,14,Stayed
+45,107044,10,PhD,HR,53,2.3,10,Left
+36,107505,15,PhD,Finance,32,2.4,10,Left
+59,56668,3,PhD,Finance,53,5.0,4,Left
+52,43061,19,High School,Marketing,46,3.5,8,Left
+28,99252,4,Master,Engineering,34,3.1,6,Stayed
+62,59749,21,Master,HR,49,4.4,4,Stayed
+58,36907,20,PhD,Finance,50,2.1,4,Left
+48,38777,13,High School,Marketing,37,2.7,2,Left
+61,113229,22,High School,Finance,55,2.1,14,Left
+45,71745,15,Master,HR,43,4.2,2,Stayed
+54,111865,17,High School,HR,33,3.3,12,Stayed
+44,101818,6,High School,Sales,40,3.6,14,Stayed
+43,43624,9,High School,Marketing,49,2.0,4,Left
+32,43321,6,Bachelor,HR,44,1.9,5,Left
+26,30488,0,PhD,Sales,48,3.0,8,Stayed
+55,42574,22,Master,Sales,36,4.0,6,Left
+64,25240,20,Master,Finance,48,3.1,14,Left
+39,63221,18,Bachelor,Finance,57,1.1,4,Left
+20,30478,15,PhD,Sales,48,4.5,13,Left
+27,75645,28,Master,Finance,40,1.3,11,Left
+35,39262,18,High School,HR,55,4.8,7,Left
+33,72796,3,Master,Engineering,34,1.1,8,Left
+31,24432,28,High School,HR,34,3.8,2,Left
+42,115257,27,Bachelor,Sales,59,1.3,12,Left
+34,84291,17,High School,Sales,51,4.6,7,Stayed
+47,99104,1,Master,HR,37,2.9,14,Stayed
+53,79399,0,Master,Finance,39,1.6,2,Left
+21,99714,14,Master,Finance,35,2.4,2,Left
+51,70428,4,Bachelor,Sales,44,1.7,8,Left
+42,107731,19,Bachelor,Marketing,45,1.7,2,Left
+41,20302,10,PhD,Finance,57,4.8,11,Left
+44,102558,9,Master,HR,46,2.8,9,Stayed
+41,20055,1,High School,Finance,37,4.2,12,Stayed
+41,28717,2,Bachelor,HR,37,3.6,1,Stayed
+61,48699,22,Master,Sales,54,3.7,9,Left
+25,93686,22,Master,Finance,38,1.5,1,Left
+34,87661,11,Bachelor,HR,31,1.9,10,Left
+62,64247,19,PhD,Sales,44,4.1,13,Stayed
+56,36748,4,Bachelor,Marketing,47,4.9,10,Stayed
+52,24621,4,Bachelor,HR,32,2.1,2,Left
+27,35034,5,High School,Marketing,46,2.1,6,Left
+63,25126,29,High School,Marketing,33,2.9,6,Left
+63,25122,8,PhD,Engineering,59,4.9,1,Left
+24,38030,1,Master,Finance,33,2.1,7,Left
+58,102838,20,Bachelor,HR,43,2.6,8,Stayed
+23,104717,11,PhD,Marketing,38,4.6,2,Stayed
+25,75658,2,High School,Engineering,38,1.0,8,Left
+64,58638,19,Bachelor,Sales,54,1.2,9,Left
+51,87067,25,Master,HR,55,3.4,6,Stayed
+49,108869,21,High School,Marketing,52,4.6,5,Stayed
+54,54674,11,High School,Finance,59,2.0,12,Left
+59,55854,23,High School,Engineering,47,2.9,9,Stayed
+35,66271,16,PhD,Marketing,39,2.8,13,Stayed
+32,93688,9,Master,Finance,50,2.9,12,Stayed
+61,58518,29,Bachelor,Marketing,33,3.5,11,Stayed
+49,30267,23,PhD,HR,41,2.9,9,Left
+38,110825,26,PhD,HR,56,2.8,1,Stayed
+36,21062,13,PhD,HR,37,2.9,11,Left
+38,70448,22,High School,Engineering,31,3.4,3,Stayed
+47,115462,16,Master,HR,51,3.1,9,Stayed
+45,26229,17,PhD,Finance,42,4.4,11,Left
+56,76793,18,Bachelor,Marketing,50,1.2,2,Left
+45,67915,16,Master,Sales,45,4.3,12,Stayed
+42,24632,13,Bachelor,Finance,57,4.4,4,Left
+28,23596,8,Master,Finance,31,2.1,4,Left
+31,26168,7,Bachelor,HR,40,2.9,2,Left
+20,27561,1,High School,Engineering,39,2.8,3,Stayed
+20,93794,12,PhD,Marketing,44,1.9,13,Left
+53,102152,24,Bachelor,Engineering,46,2.6,3,Stayed
+51,46734,6,Master,Marketing,37,1.2,1,Left
+44,26371,8,PhD,Marketing,47,2.1,6,Left
+59,46069,21,PhD,Engineering,52,4.3,8,Left
+64,99905,21,Master,Finance,38,2.1,12,Left
+20,32910,10,Bachelor,Marketing,54,4.3,3,Left
+35,93479,13,High School,Engineering,37,3.1,5,Stayed
+58,97735,3,High School,Marketing,56,4.5,1,Stayed
+24,101264,25,Bachelor,Sales,43,3.3,10,Stayed
+41,43275,25,PhD,Finance,57,1.1,7,Left
+48,92274,28,PhD,HR,55,3.7,10,Stayed
+22,101449,12,PhD,Marketing,54,1.2,13,Left
+31,80004,1,PhD,Sales,47,2.8,1,Stayed
+45,82981,22,Bachelor,HR,51,4.7,12,Stayed
+35,104659,4,PhD,HR,49,1.7,11,Left
+56,74553,10,Master,Marketing,59,2.6,9,Stayed
+41,68447,5,PhD,Engineering,49,3.9,8,Stayed
+48,54529,17,High School,Marketing,50,4.5,7,Stayed
+33,95703,20,PhD,Sales,41,3.7,10,Stayed
+47,96090,9,Bachelor,HR,48,2.0,7,Left
+24,37260,3,High School,Marketing,43,3.7,5,Stayed
+49,23812,8,Bachelor,Engineering,46,2.2,5,Left
+24,48024,5,Bachelor,Marketing,53,3.9,11,Left
+31,78656,1,High School,Finance,50,4.8,13,Stayed
+35,47285,16,Bachelor,Engineering,32,3.9,5,Left
+45,112436,4,Bachelor,Sales,55,4.5,1,Stayed
+45,21605,24,PhD,HR,59,1.0,8,Left
+40,91158,5,Master,Marketing,52,3.9,12,Stayed
+58,92303,25,Bachelor,Engineering,36,4.3,11,Stayed
+55,47139,11,Bachelor,Finance,46,1.2,1,Left
+52,97149,22,Bachelor,Engineering,41,4.5,4,Stayed
+49,76138,20,PhD,Finance,38,2.0,9,Left
+56,96125,9,Master,Sales,44,3.7,14,Stayed
+42,33918,21,High School,HR,47,4.2,9,Left
+29,105655,20,PhD,Sales,50,3.7,5,Stayed
+24,47446,26,PhD,Marketing,42,1.4,4,Left
+55,33046,24,Master,Engineering,59,3.4,3,Left
+53,44818,5,Master,Finance,50,3.2,3,Stayed
+50,24324,26,PhD,Finance,59,4.6,12,Left
+29,96323,7,High School,Engineering,37,2.6,5,Stayed
+38,29111,1,PhD,Engineering,43,2.3,10,Left
+51,58110,11,Master,Marketing,37,4.0,1,Stayed
+20,36389,12,High School,Sales,43,2.7,5,Left
+24,61427,24,Master,Finance,36,3.6,6,Stayed
+64,99579,20,High School,Marketing,52,3.6,7,Stayed
+23,48746,6,Bachelor,Sales,41,4.6,12,Left
+35,107886,9,Master,Marketing,40,3.4,9,Stayed
+43,20117,12,Master,Finance,51,3.0,3,Left
+35,104471,16,PhD,Engineering,51,1.6,2,Left
+21,33234,25,Master,Engineering,40,1.5,14,Left
+47,73441,20,Master,Sales,54,1.6,3,Left
+51,20846,27,Bachelor,HR,51,1.7,12,Left
+46,30954,29,Master,Sales,57,3.6,9,Left
+39,99239,25,Bachelor,HR,58,4.0,12,Stayed
+43,66514,13,Bachelor,Marketing,42,3.1,7,Stayed
+31,108236,1,Bachelor,Marketing,47,4.3,9,Stayed
+54,117579,27,Bachelor,Finance,31,5.0,13,Stayed
+52,26469,21,High School,HR,58,4.3,2,Left
+52,50105,10,PhD,Finance,50,3.8,5,Stayed
+62,62101,0,High School,Engineering,44,3.1,13,Stayed
+56,84323,18,Master,HR,49,2.8,4,Stayed
+31,111922,20,High School,Sales,56,1.3,2,Left
+22,78067,3,High School,Engineering,47,2.6,9,Stayed
+20,69376,18,Master,Engineering,44,4.6,9,Stayed
+52,65587,25,Master,Sales,48,4.2,6,Stayed
+59,56976,28,Master,Engineering,52,1.9,11,Left
+29,87584,20,High School,HR,53,2.9,6,Stayed
+62,98477,10,High School,Finance,41,4.3,8,Stayed
+63,62533,7,Master,Engineering,42,1.3,6,Left
+48,21828,10,PhD,HR,51,2.5,1,Left
+32,21917,3,PhD,Marketing,40,4.4,4,Stayed
+31,40618,16,Bachelor,HR,34,2.6,13,Left
+50,52254,26,Master,Finance,58,1.3,7,Left
+21,67362,6,Bachelor,HR,30,3.2,13,Stayed
+54,40128,7,PhD,Sales,53,4.4,13,Left
